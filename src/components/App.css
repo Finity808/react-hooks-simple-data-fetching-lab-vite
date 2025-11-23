@@ -1,0 +1,16 @@
+.paw-wrapper {
+  position: fixed;
+  pointer-events: none;
+  transform-origin: center;
+}
+
+.paw-emoji {
+  display: inline-block;
+  font-size: 24px;
+  animation: fadeScale 3s forwards;
+}
+
+@keyframes fadeScale {
+  0% { opacity: 0.8; transform: scale(1); }
+  100% { opacity: 0; transform: scale(0.5); }
+}
